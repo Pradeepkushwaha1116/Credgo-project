@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ loan.loan_name }} - Apply Now</title>
+</head>
+<body>
+    <h1>{{ loan.loan_name }}</h1>
+    <p>Lender: {{ loan.lender_name }}</p>
+    <p>Category: {{ loan.loan_category }}</p>
+
+    <h2>Apply Now</h2>
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

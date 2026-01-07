@@ -1,0 +1,80 @@
+[
+  {
+    "model": "CredGoMenu.state",
+    "pk": 1,
+    "fields": { "name": "Rajasthan" }
+  },
+  {
+    "model": "CredGoMenu.state",
+    "pk": 2,
+    "fields": { "name": "Maharashtra" }
+  },
+
+  {
+    "model": "CredGoMenu.district",
+    "pk": 1,
+    "fields": { "state": 1, "name": "Jaipur" }
+  },
+  {
+    "model": "CredGoMenu.district",
+    "pk": 2,
+    "fields": { "state": 1, "name": "Udaipur" }
+  },
+  {
+    "model": "CredGoMenu.district",
+    "pk": 3,
+    "fields": { "state": 2, "name": "Mumbai" }
+  },
+  {
+    "model": "CredGoMenu.district",
+    "pk": 4,
+    "fields": { "state": 2, "name": "Pune" }
+  },
+
+  {
+    "model": "CredGoMenu.city",
+    "pk": 1,
+    "fields": { "district": 1, "name": "Malviya Nagar", "is_metro": false }
+  },
+  {
+    "model": "CredGoMenu.city",
+    "pk": 2,
+    "fields": { "district": 1, "name": "Mansarovar", "is_metro": false }
+  },
+  {
+    "model": "CredGoMenu.city",
+    "pk": 3,
+    "fields": { "district": 3, "name": "Andheri", "is_metro": true }
+  },
+  {
+    "model": "CredGoMenu.city",
+    "pk": 4,
+    "fields": { "district": 4, "name": "Shivaji Nagar", "is_metro": false }
+  },
+
+  {
+    "model": "CredGoMenu.pincode",
+    "pk": 1,
+    "fields": { "state": 1, "district": 1, "city": 1, "code": "302017", "landmark": "Near World Trade Park" }
+  },
+  {
+    "model": "CredGoMenu.pincode",
+    "pk": 2,
+    "fields": { "state": 1, "district": 1, "city": 2, "code": "302020", "landmark": "Near Mansarovar Metro Station" }
+  },
+  {
+    "model": "CredGoMenu.pincode",
+    "pk": 3,
+    "fields": { "state": 1, "district": 2, "city": null, "code": "313001", "landmark": "Fateh Sagar Lake" }
+  },
+  {
+    "model": "CredGoMenu.pincode",
+    "pk": 4,
+    "fields": { "state": 2, "district": 3, "city": 3, "code": "400053", "landmark": "Near Infinity Mall" }
+  },
+  {
+    "model": "CredGoMenu.pincode",
+    "pk": 5,
+    "fields": { "state": 2, "district": 4, "city": 4, "code": "411005", "landmark": "Near Fergusson College" }
+  }
+]
